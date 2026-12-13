@@ -42,7 +42,7 @@ const GOOGLE_FONTS_URL = `https://fonts.googleapis.com/css2?${GOOGLE_FONTS}&disp
 // Eagerly loaded because Cinema is a top-level mode; gating behind
 // data-mode would cost a FOUT on mode switch.
 const LXGW_WENKAI_URL =
-  "https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css";
+  "https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&display=swap";
 
 export default async function RootLayout({
   children,
