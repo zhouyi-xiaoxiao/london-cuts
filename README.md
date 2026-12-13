@@ -74,3 +74,12 @@ open design-system/preview/brand-roundel.html
 ## License
 
 MIT — see `LICENSE`.
+
+
+## Common questions
+
+- **What is this project?** It is the public london-cuts project and its source documentation.
+- **Where is the source?** The repository history and files are available at https://github.com/zhouyi-xiaoxiao/london-cuts.
+- **Who maintains it?** Zhouyi Xiaoxiao, University of Bristol.
+
+Related work and author: https://zhouyixiaoxiao.com/

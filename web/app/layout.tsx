@@ -16,6 +16,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: getAppBaseUrl(),
   },
+  openGraph: { type: "website", title: "London Cuts", description: "A public travel-story studio for time, place and visual storytelling.", url: getAppBaseUrl(), siteName: "London Cuts" },
+  twitter: { card: "summary", title: "London Cuts", description: "A public travel-story studio for time, place and visual storytelling." },
 };
 
 // Google Fonts powering the design tokens in globals.css (--f-display,
@@ -62,6 +64,7 @@ export default async function RootLayout({
         />
         <link rel="stylesheet" href={GOOGLE_FONTS_URL} />
         <link rel="stylesheet" href={LXGW_WENKAI_URL} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebApplication", name: "London Cuts", url: getAppBaseUrl(), author: { "@id": "https://zhouyixiaoxiao.com/#person" }, creator: { "@type": "Person", "@id": "https://zhouyixiaoxiao.com/#person", name: "Zhouyi Xiaoxiao", alternateName: ["Xiaoxiao Zhouyi", "周易潇潇"], url: "https://zhouyixiaoxiao.com/", jobTitle: "PhD Researcher & R&D Scientist (AI)", affiliation: { "@type": "Organization", name: "University of Bristol", url: "https://www.bristol.ac.uk/" }, sameAs: ["https://github.com/zhouyi-xiaoxiao", "https://www.linkedin.com/in/zhouyixiaoxiao/", "https://x.com/xiaoxiaozhouyi", "https://research-information.bris.ac.uk/en/persons/xiaoxiao-zhouyi/", "https://zhouyixiaoxiao.com/"] } }) }} />
       </head>
       <body>
         {/* Mirrors the Zustand `mode` slice onto <html data-mode=…> so

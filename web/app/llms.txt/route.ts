@@ -22,6 +22,8 @@ export async function GET(req: Request) {
     `- OpenAPI: ${base}/api/openapi.json${zh ? "?lang=zh" : ""}`,
     `- MCP endpoint: ${base}/mcp${zh ? "?lang=zh" : ""}`,
     `- ${zh ? "完整 AI 指南" : "Full AI guide"}: ${base}/llms-full.txt${zh ? "?lang=zh" : ""}`,
+    `- ${zh ? "代码仓库" : "Repository"}: https://github.com/zhouyi-xiaoxiao/london-cuts`,
+    `- ${zh ? "作者主页" : "Author"}: https://zhouyixiaoxiao.com/`,
     "",
     zh ? "## 公开项目" : "## Public Projects",
     "",
